@@ -1,0 +1,5517 @@
+{
+  "version": "2.9",
+  "children": [
+    {
+      "type": "frame",
+      "id": "kGupV",
+      "x": -123,
+      "y": -50,
+      "name": "收银台",
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F5F5",
+      "layout": "vertical",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "E7Wdx",
+          "name": "header",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFFFFF",
+          "padding": [
+            0,
+            16
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "2Ag5a",
+              "name": "closeIcon",
+              "width": 24,
+              "height": 24,
+              "iconFontName": "close",
+              "iconFontFamily": "Material Symbols Outlined",
+              "fill": "#333333"
+            },
+            {
+              "type": "frame",
+              "id": "G1Ivn",
+              "name": "titleCol",
+              "layout": "vertical",
+              "gap": 2,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "WFXgk",
+                  "name": "title",
+                  "fill": "#333333",
+                  "content": "收银台",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "eRhxj",
+                  "name": "subtitle",
+                  "fill": "#999999",
+                  "content": "shanchuan.singbada.com",
+                  "fontFamily": "Inter",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "icon_font",
+              "id": "Yfi3y",
+              "name": "moreIcon",
+              "width": 24,
+              "height": 24,
+              "iconFontName": "more_horiz",
+              "iconFontFamily": "Material Symbols Outlined",
+              "fill": "#333333"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "a3Jv3",
+          "name": "amountArea",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "padding": [
+            32,
+            0
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Mb9Xk",
+              "name": "amountRow",
+              "gap": 4,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "X9JtZ",
+                  "name": "currency",
+                  "fill": "#E53935",
+                  "content": "¥",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "pMzeM",
+                  "name": "amount",
+                  "fill": "#E53935",
+                  "content": "70000",
+                  "fontFamily": "Inter",
+                  "fontSize": 36,
+                  "fontWeight": "bold"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "6DspC",
+              "name": "countdownBadge",
+              "fill": "#FFEBEE",
+              "cornerRadius": 16,
+              "padding": [
+                4,
+                12
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "h77nm",
+                  "name": "countdownText",
+                  "fill": "#E53935",
+                  "content": "支付剩余时间：00:58:32",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "8Yt5G",
+          "name": "contentArea",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            0,
+            16
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "MZcjq",
+              "name": "payCard",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "zKaT4",
+                  "name": "cardTitle",
+                  "fill": "#666666",
+                  "content": "支付方式",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "6sW3i",
+                  "name": "wxRow",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "nDbQ9",
+                      "name": "wxIcon",
+                      "width": 28,
+                      "height": 28,
+                      "iconFontName": "chat",
+                      "iconFontFamily": "Material Symbols Outlined",
+                      "fill": "#09B83E"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xnI4i",
+                      "name": "wxTextCol",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "LYRGa",
+                          "name": "wxTitle",
+                          "fill": "#333333",
+                          "content": "微信支付",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "pXIHd",
+                          "name": "wxSub",
+                          "fill": "#999999",
+                          "content": "使用微信快捷支付",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "Vg0aH",
+                      "name": "wxRadio",
+                      "width": 20,
+                      "height": 20,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#CCCCCC"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "line",
+                  "id": "NVcVN",
+                  "name": "divider1",
+                  "fill": "#F0F0F0",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "Mjgd9",
+                  "name": "aliRow",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "zPPny",
+                      "name": "aliIcon",
+                      "width": 28,
+                      "height": 28,
+                      "iconFontName": "payments",
+                      "iconFontFamily": "Material Symbols Outlined",
+                      "fill": "#1677FF"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "w7riR",
+                      "name": "aliTextCol",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KN0ix",
+                          "name": "aliTitle",
+                          "fill": "#333333",
+                          "content": "支付宝支付",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "eA8oh",
+                          "name": "aliSub",
+                          "fill": "#999999",
+                          "content": "使用支付宝支付",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "s8hDl",
+                      "name": "aliRadio",
+                      "width": 20,
+                      "height": 20,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#CCCCCC"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "line",
+                  "id": "ojzHh",
+                  "name": "divider2",
+                  "fill": "#F0F0F0",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "dQxHc",
+                  "name": "offRow",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "FEfXV",
+                      "name": "offIcon",
+                      "width": 28,
+                      "height": 28,
+                      "iconFontName": "account_balance_wallet",
+                      "iconFontFamily": "Material Symbols Outlined",
+                      "fill": "#FF6B00"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XzvZT",
+                      "name": "offTextCol",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "QVTxw",
+                          "name": "offTitle",
+                          "fill": "#333333",
+                          "content": "线下支付",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "8GOIy",
+                          "name": "offSub",
+                          "fill": "#999999",
+                          "content": "使用线下付款",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "7wR5u",
+                      "name": "offRadio",
+                      "width": 20,
+                      "height": 20,
+                      "fill": "#E53935",
+                      "cornerRadius": 10,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "RcOfh",
+                          "name": "checkIcon",
+                          "width": 14,
+                          "height": 14,
+                          "iconFontName": "check",
+                          "iconFontFamily": "Material Symbols Outlined",
+                          "fill": "#FFFFFF"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "lYpnJ",
+              "name": "uploadBox",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "RRPZ4",
+                  "name": "uploadHeader",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RGOKz",
+                      "name": "uploadTitle",
+                      "fill": "#333333",
+                      "content": "上传付款截图",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Ono5R",
+                      "name": "uploadReq",
+                      "fill": "#E53935",
+                      "content": "(必填)",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WhBPu",
+                  "name": "uploadArea",
+                  "width": 80,
+                  "height": 80,
+                  "fill": "#F5F5F5",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#E0E0E0"
+                  },
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "G6njy",
+                      "name": "uploadIcon",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "add",
+                      "iconFontFamily": "Material Symbols Outlined",
+                      "fill": "#999999"
+                    },
+                    {
+                      "type": "text",
+                      "id": "1cLht",
+                      "name": "uploadText",
+                      "fill": "#999999",
+                      "content": "上传图片",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "WDfUB",
+          "name": "bottomArea",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 24,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "GmDKl",
+              "name": "confirmBtn",
+              "width": "fill_container",
+              "height": 48,
+              "fill": "#E53935",
+              "cornerRadius": 24,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "nltp1",
+                  "name": "confirmText",
+                  "fill": "#FFFFFF",
+                  "content": "确认支付",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "bold"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "ydhsr",
+              "name": "cancelText",
+              "fill": "#999999",
+              "content": "暂不支付",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "5y1bp",
+      "x": 295,
+      "y": -50,
+      "name": "订单详情",
+      "clip": true,
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F5F5",
+      "layout": "vertical",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "LIwBG",
+          "name": "header",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFFFFF",
+          "padding": [
+            0,
+            16
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "yQ9aJ",
+              "name": "closeIcon",
+              "width": 24,
+              "height": 24,
+              "iconFontName": "close",
+              "iconFontFamily": "Material Symbols Outlined",
+              "fill": "#333333"
+            },
+            {
+              "type": "frame",
+              "id": "BclJK",
+              "name": "titleCol",
+              "layout": "vertical",
+              "gap": 2,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "cOcM0",
+                  "name": "title",
+                  "fill": "#333333",
+                  "content": "订单详情",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "xXSYb",
+                  "name": "subtitle",
+                  "fill": "#999999",
+                  "content": "shanchuan.singbada.com",
+                  "fontFamily": "Inter",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "icon_font",
+              "id": "LSAWp",
+              "name": "moreIcon",
+              "width": 24,
+              "height": 24,
+              "iconFontName": "more_horiz",
+              "iconFontFamily": "Material Symbols Outlined",
+              "fill": "#333333"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "YRw68",
+          "name": "OrderContent",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "padding": [
+            0,
+            0,
+            80,
+            0
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "G15jX",
+              "name": "timeline",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "padding": 16,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "qEyID",
+                  "name": "t1",
+                  "fill": "#333333",
+                  "content": "待付款",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "NeqBu",
+                  "name": "t2",
+                  "fill": "#999999",
+                  "content": "待发货",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "wj08S",
+                  "name": "t3",
+                  "fill": "#999999",
+                  "content": "待收货",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "30Glz",
+                  "name": "t4",
+                  "fill": "#999999",
+                  "content": "待评价",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "DNCiG",
+                  "name": "t5",
+                  "fill": "#999999",
+                  "content": "已完成",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Cwjvp",
+              "name": "addrBlock",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "fPes4",
+                  "name": "nameRow",
+                  "gap": 16,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VR8N2",
+                      "name": "n1",
+                      "fill": "#333333",
+                      "content": "阿甘",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "oVlbF",
+                      "name": "n2",
+                      "fill": "#333333",
+                      "content": "18520654982",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "Ake7d",
+                  "name": "addr",
+                  "fill": "#666666",
+                  "content": "广东省 广州市 番禺区 南村一号",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "D5inA",
+              "name": "prodBlock",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "yKPEs",
+                  "name": "t",
+                  "fill": "#333333",
+                  "content": "共1件商品",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "fKnNt",
+                  "name": "prodRow",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "G1Nc5",
+                      "name": "prodImg",
+                      "width": 60,
+                      "height": 60,
+                      "fill": "#1A237E",
+                      "cornerRadius": 4,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "k9ZnJ",
+                          "name": "tImg",
+                          "fill": "#FFFFFF",
+                          "content": "高级版",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VAsO3",
+                      "name": "prodInfo",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "RMb1M",
+                          "name": "prodTitleRow",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "P32rg",
+                              "name": "tTitle",
+                              "fill": "#333333",
+                              "content": "衣云AI系统",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "7khdM",
+                              "name": "tQty",
+                              "fill": "#999999",
+                              "content": "x 1",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "6ryg0",
+                          "name": "tSub",
+                          "fill": "#999999",
+                          "content": "高级版",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "PMkVf",
+                          "name": "tPrice",
+                          "fill": "#333333",
+                          "content": "¥ 70000.00",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "0tvDS",
+                  "name": "contactRow",
+                  "width": "fill_container",
+                  "gap": 4,
+                  "padding": [
+                    16,
+                    0,
+                    0,
+                    0
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "mKBbG",
+                      "name": "cIcon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "support_agent",
+                      "iconFontFamily": "Material Symbols Outlined",
+                      "fill": "#666666"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yguQQ",
+                      "name": "cText",
+                      "fill": "#666666",
+                      "content": "联系客服",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "W5Xt6",
+              "name": "infoBlock",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eQYvS",
+                  "name": "row1",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Anriz",
+                      "name": "r1l",
+                      "fill": "#666666",
+                      "content": "订单号：",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OupnB",
+                      "name": "val1",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MOdCS",
+                          "name": "v1t",
+                          "fill": "#333333",
+                          "content": "cp560826095146893312",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "8HLwl",
+                          "name": "copyBtn",
+                          "fill": "#F5F5F5",
+                          "cornerRadius": 4,
+                          "layout": "vertical",
+                          "padding": [
+                            2,
+                            6
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Gl2ha",
+                              "name": "copyT",
+                              "fill": "#666666",
+                              "content": "复制",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NEE1c",
+                  "name": "row2",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pE7BP",
+                      "name": "r2l",
+                      "fill": "#666666",
+                      "content": "下单时间：",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "rFe5r",
+                      "name": "r2r",
+                      "fill": "#333333",
+                      "content": "2026-03-28 14:02:40",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ojzhl",
+                  "name": "row3",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BncGS",
+                      "name": "r3l",
+                      "fill": "#666666",
+                      "content": "支付状态：",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Mvgh2",
+                      "name": "r3r",
+                      "fill": "#333333",
+                      "content": "未支付",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "v1ebO",
+                  "name": "row4",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ikTPA",
+                      "name": "r4l",
+                      "fill": "#666666",
+                      "content": "付款截图：",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bLEe9",
+                      "name": "imgPh",
+                      "width": 60,
+                      "height": 80,
+                      "fill": "#E0E0E0",
+                      "cornerRadius": 4,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "VpKKH",
+                          "name": "imgIco",
+                          "width": 24,
+                          "height": 24,
+                          "iconFontName": "image",
+                          "iconFontFamily": "Material Symbols Outlined",
+                          "fill": "#999999"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "KKxtg",
+              "name": "priceBlock",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "z230T",
+                  "name": "pRow1",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pZIJJ",
+                      "name": "pr1l",
+                      "fill": "#666666",
+                      "content": "商品总价：",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "94zDQ",
+                      "name": "pr1r",
+                      "fill": "#333333",
+                      "content": "¥ 70000.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BEDed",
+                  "name": "pRow2",
+                  "width": "fill_container",
+                  "gap": 8,
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LVphD",
+                      "name": "pr2l",
+                      "fill": "#333333",
+                      "content": "实付款：",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "PZxfN",
+                      "name": "pr2r",
+                      "fill": "#333333",
+                      "content": "¥ 70000.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "M7tXF",
+          "layoutPosition": "absolute",
+          "x": 0,
+          "y": 740,
+          "name": "bottomNav",
+          "width": 375,
+          "fill": "#FFFFFF",
+          "padding": [
+            12,
+            16
+          ],
+          "justifyContent": "end",
+          "children": [
+            {
+              "type": "frame",
+              "id": "xEIVh",
+              "name": "cancelBtn",
+              "cornerRadius": 16,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#CCCCCC"
+              },
+              "layout": "vertical",
+              "padding": [
+                8,
+                16
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Mh6yW",
+                  "name": "cbT",
+                  "fill": "#666666",
+                  "content": "取消订单",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "tx1IR",
+      "x": 724,
+      "y": 1103,
+      "name": "后台确认付款弹窗",
+      "width": 480,
+      "fill": "#FFFFFF",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 1,
+        "fill": "#E8E8E8"
+      },
+      "effect": {
+        "type": "shadow",
+        "shadowType": "outer",
+        "color": "#00000033",
+        "offset": {
+          "x": 0,
+          "y": 4
+        },
+        "blur": 12
+      },
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "LqiyA",
+          "name": "mHeader",
+          "width": "fill_container",
+          "padding": [
+            16,
+            24
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "SZgCG",
+              "name": "mTitle",
+              "fill": "#333333",
+              "content": "提示",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "icon_font",
+              "id": "ZSqGI",
+              "name": "mClose",
+              "width": 20,
+              "height": 20,
+              "iconFontName": "close",
+              "iconFontFamily": "Material Symbols Outlined",
+              "fill": "#999999"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "3gADU",
+          "name": "mBody",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": [
+            0,
+            24,
+            24,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "l5dnW",
+              "name": "warnRow",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "ZlJGz",
+                  "name": "warnIcon",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "error",
+                  "iconFontFamily": "Material Symbols Outlined",
+                  "fill": "#FAAD14"
+                },
+                {
+                  "type": "text",
+                  "id": "7y4nj",
+                  "name": "warnText",
+                  "fill": "#333333",
+                  "content": "确定要修改订单为已支付吗？",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "xU6sH",
+              "name": "formArea",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                0,
+                0,
+                0,
+                32
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "dLZk5",
+                  "name": "amtRow",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LuMAT",
+                      "name": "amtReq",
+                      "fill": "#FF4D4F",
+                      "content": "*",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "9iiXQ",
+                      "name": "amtLabel",
+                      "fill": "#666666",
+                      "content": "实际支付金额:",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ohIod",
+                      "name": "amtInput",
+                      "width": 200,
+                      "height": 32,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 2,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#D9D9D9"
+                      },
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NjF26",
+                          "name": "amtVal",
+                          "fill": "#333333",
+                          "content": "70000.00",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "3GIps",
+                      "name": "amtUnit",
+                      "fill": "#333333",
+                      "content": "元",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iK7nZ",
+                  "name": "picRow",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "YVH1N",
+                      "name": "reqCol",
+                      "padding": [
+                        4,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "mpNs7",
+                          "name": "picReq",
+                          "fill": "#FF4D4F",
+                          "content": "*",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AqMxG",
+                      "name": "labelCol",
+                      "padding": [
+                        4,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "5QBpB",
+                          "name": "picLabel",
+                          "fill": "#666666",
+                          "content": "付款截图:",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MRyYV",
+                      "name": "picList",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        0,
+                        0,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OQB4u",
+                          "name": "pic1",
+                          "width": 60,
+                          "height": 60,
+                          "fill": "#F5F5F5",
+                          "cornerRadius": 2,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#D9D9D9"
+                          },
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "kD8n9",
+                              "name": "pic1Icon",
+                              "width": 24,
+                              "height": 24,
+                              "iconFontName": "image",
+                              "iconFontFamily": "Material Symbols Outlined",
+                              "fill": "#999999"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "mB6FE",
+                          "name": "picAdd",
+                          "width": 60,
+                          "height": 60,
+                          "fill": "#FAFAFA",
+                          "cornerRadius": 2,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#D9D9D9"
+                          },
+                          "layout": "vertical",
+                          "gap": 2,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "7NgUo",
+                              "name": "picAddIcon",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "add",
+                              "iconFontFamily": "Material Symbols Outlined",
+                              "fill": "#999999"
+                            },
+                            {
+                              "type": "text",
+                              "id": "yWP75",
+                              "name": "picAddText",
+                              "fill": "#999999",
+                              "content": "上传",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "9Fjg8",
+          "name": "mFooter",
+          "width": "fill_container",
+          "stroke": {
+            "thickness": {
+              "top": 1
+            },
+            "fill": "#F0F0F0"
+          },
+          "gap": 12,
+          "padding": [
+            12,
+            24,
+            16,
+            24
+          ],
+          "justifyContent": "end",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Dipwc",
+              "name": "btnCancel",
+              "fill": "#FFFFFF",
+              "cornerRadius": 2,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#D9D9D9"
+              },
+              "layout": "vertical",
+              "padding": [
+                6,
+                16
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "jCOZW",
+                  "name": "btnCancelText",
+                  "fill": "#333333",
+                  "content": "取消",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WBA0Z",
+              "name": "btnOk",
+              "fill": "#1677FF",
+              "cornerRadius": 2,
+              "layout": "vertical",
+              "padding": [
+                6,
+                16
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "NIYZc",
+                  "name": "btnOkText",
+                  "fill": "#FFFFFF",
+                  "content": "确定",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "YUODS",
+      "x": -130,
+      "y": 1103,
+      "name": "网页端订单详情",
+      "width": 800,
+      "fill": "#FFFFFF",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "BCzlI",
+          "name": "hTop",
+          "width": "fill_container",
+          "stroke": {
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "#E8E8E8"
+          },
+          "padding": [
+            16,
+            24
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "o5RSo",
+              "name": "hTitle",
+              "fill": "#333333",
+              "content": "订单详情",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "icon_font",
+              "id": "ItS8E",
+              "name": "hClose",
+              "width": 24,
+              "height": 24,
+              "iconFontName": "close",
+              "iconFontFamily": "Material Symbols Outlined",
+              "fill": "#999999"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "PPWch",
+          "name": "statusBox",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "QDWQw",
+              "name": "sTop",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "s0e4H",
+                  "name": "sIcon",
+                  "width": 48,
+                  "height": 48,
+                  "fill": "#1890FF",
+                  "cornerRadius": 4,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "S8orb",
+                      "name": "sIconInner",
+                      "width": 28,
+                      "height": 28,
+                      "iconFontName": "assignment",
+                      "iconFontFamily": "Material Symbols Outlined",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "0wVq2",
+                  "name": "sTitleCol",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "HSVw4",
+                      "name": "sTitle",
+                      "fill": "#333333",
+                      "content": "普通订单",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "84UlZ",
+                      "name": "sNo",
+                      "fill": "#666666",
+                      "content": "订单号: cp560826095146893312",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "CHtFz",
+              "name": "sGrid",
+              "width": "fill_container",
+              "gap": 64,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "zBRcW",
+                  "name": "c1",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wFqpy",
+                      "name": "l1",
+                      "fill": "#666666",
+                      "content": "订单状态",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Mg2Iw",
+                      "name": "v1",
+                      "fill": "#333333",
+                      "content": "线下付款,未支付",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ndpcX",
+                  "name": "c2",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "9oCBv",
+                      "name": "l2",
+                      "fill": "#666666",
+                      "content": "实际支付",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "CHAca",
+                      "name": "v2",
+                      "fill": "#333333",
+                      "content": "¥ 70000.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ozduA",
+                  "name": "c3",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "1AZiv",
+                      "name": "l3",
+                      "fill": "#666666",
+                      "content": "支付方式",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "nVgFG",
+                      "name": "v3",
+                      "fill": "#333333",
+                      "content": "其它方式",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LDDpy",
+                  "name": "c4",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "6jCNE",
+                      "name": "l4",
+                      "fill": "#666666",
+                      "content": "支付时间",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "gED6m",
+          "name": "tabs",
+          "width": "fill_container",
+          "fill": "#F5F5F5",
+          "padding": [
+            0,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "bpnYO",
+              "name": "tab1",
+              "stroke": {
+                "thickness": {
+                  "bottom": 2
+                },
+                "fill": "#1890FF"
+              },
+              "padding": [
+                12,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "JNQ78",
+                  "name": "t1T",
+                  "fill": "#1890FF",
+                  "content": "订单信息",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qzxXZ",
+              "name": "tab2",
+              "padding": [
+                12,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "afe0K",
+                  "name": "t2T",
+                  "fill": "#333333",
+                  "content": "商品信息",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WWEms",
+              "name": "tab3",
+              "padding": [
+                12,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "cWUY6",
+                  "name": "t3T",
+                  "fill": "#333333",
+                  "content": "订单记录",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "n0zus",
+          "name": "contentBox",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "Brtfa",
+              "name": "sec1",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "8ptK3",
+                  "name": "s1Title",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "8OzaJ",
+                      "name": "s1Bar",
+                      "width": 4,
+                      "height": 14,
+                      "fill": "#1890FF",
+                      "cornerRadius": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "g1QhW",
+                      "name": "s1T",
+                      "fill": "#333333",
+                      "content": "用户信息",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "051uA",
+                  "name": "s1Grid",
+                  "width": "fill_container",
+                  "gap": 120,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bYfSq",
+                      "name": "u1",
+                      "fill": "#666666",
+                      "content": "用户名称: 阿甘",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "7xIsr",
+                      "name": "u2",
+                      "fill": "#666666",
+                      "content": "绑定电话: 18520654982",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "line",
+              "id": "AQ63O",
+              "name": "div1",
+              "fill": "#E8E8E8",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "WqjUY",
+              "name": "sec2",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ybqD1",
+                  "name": "s2Title",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sjv64",
+                      "name": "s2Bar",
+                      "width": 4,
+                      "height": 14,
+                      "fill": "#1890FF",
+                      "cornerRadius": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "gHPYM",
+                      "name": "s2T",
+                      "fill": "#333333",
+                      "content": "收货信息",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Yj7He",
+                  "name": "s2Grid",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VPxgW",
+                      "name": "r1",
+                      "fill": "#666666",
+                      "content": "收货人: 阿甘",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "dQaBZ",
+                      "name": "r2",
+                      "fill": "#666666",
+                      "content": "收货电话: 18520654982",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FAcMA",
+                      "name": "r3",
+                      "fill": "#666666",
+                      "content": "收货地址: 广东省 广州市 番禺区 南村一号",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "line",
+              "id": "oh8Il",
+              "name": "div2",
+              "fill": "#E8E8E8",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "C8cEf",
+              "name": "sec3",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nJI4V",
+                  "name": "s3Title",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Tv7ZG",
+                      "name": "s3Bar",
+                      "width": 4,
+                      "height": 14,
+                      "fill": "#1890FF",
+                      "cornerRadius": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "4P7Nd",
+                      "name": "s3T",
+                      "fill": "#333333",
+                      "content": "订单信息",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "f4nUv",
+                  "name": "s3Grid1",
+                  "width": "fill_container",
+                  "gap": 64,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "aQKJX",
+                      "name": "o1",
+                      "fill": "#666666",
+                      "content": "创建时间: 2026-03-28 14:02:40",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "i45Ca",
+                      "name": "o2",
+                      "fill": "#666666",
+                      "content": "商品总数: 1",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "LbzLx",
+                      "name": "o3",
+                      "fill": "#666666",
+                      "content": "商品总价: 70000.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "1ryFc",
+                  "name": "s3Grid2",
+                  "width": "fill_container",
+                  "gap": 64,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "M7oUf",
+                      "name": "o4",
+                      "fill": "#666666",
+                      "content": "优惠券金额: 0.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "f2g3W",
+                      "name": "o5",
+                      "fill": "#666666",
+                      "content": "积分抵扣: 0.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "X2uDo",
+                      "name": "o6",
+                      "fill": "#666666",
+                      "content": "交付邮费: 0.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ToUQA",
+                  "name": "s3Grid3",
+                  "width": "fill_container",
+                  "gap": 64,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nSoaQ",
+                      "name": "o7",
+                      "fill": "#666666",
+                      "content": "用户等级优惠: 0.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "u5JAT",
+                      "name": "o8",
+                      "fill": "#666666",
+                      "content": "付费会员优惠: 0.0",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Hqawz",
+                      "name": "o9",
+                      "fill": "#666666",
+                      "content": "实际支付: 70000.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CXFzj",
+                  "name": "picArea",
+                  "gap": 8,
+                  "padding": [
+                    16,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ANqpS",
+                      "name": "picLabel",
+                      "fill": "#666666",
+                      "content": "付款截图:",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "v9QUc",
+                      "name": "picBox",
+                      "width": 80,
+                      "height": 80,
+                      "fill": "#F5F5F5",
+                      "cornerRadius": 4,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#E8E8E8"
+                      },
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "W9dWu",
+                          "name": "picIcon",
+                          "width": 24,
+                          "height": 24,
+                          "iconFontName": "image",
+                          "iconFontFamily": "Material Symbols Outlined",
+                          "fill": "#999999"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "line",
+              "id": "wMbCF",
+              "name": "div3",
+              "fill": "#E8E8E8",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "n4mmV",
+              "name": "sec4",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "zhfhA",
+                  "name": "s4Title",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "12RIf",
+                      "name": "s4Bar",
+                      "width": 4,
+                      "height": 14,
+                      "fill": "#1890FF",
+                      "cornerRadius": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "vASnR",
+                      "name": "s4T",
+                      "fill": "#333333",
+                      "content": "返佣信息(金额 | 用户UID)",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PoZDE",
+                  "name": "s4Grid1",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "0ObgK",
+                      "name": "f1",
+                      "fill": "#666666",
+                      "content": "一级佣金: 17500.00 | 3",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "70hvU",
+                      "name": "f2",
+                      "fill": "#666666",
+                      "content": "二级佣金: 0.00 | 0",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "iW6AR",
+                      "name": "f3",
+                      "fill": "#666666",
+                      "content": "员工返佣: 0.00 | 0",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "u0TLm",
+                  "name": "s4Grid2",
+                  "width": "fill_container",
+                  "gap": 180,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VHbKP",
+                      "name": "f4",
+                      "fill": "#666666",
+                      "content": "代理商佣金: 0.00 | 0",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "oMs7o",
+                      "name": "f5",
+                      "fill": "#666666",
+                      "content": "事业部佣金: 0.00 | 0",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "line",
+              "id": "5G3nb",
+              "name": "div4",
+              "fill": "#E8E8E8",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "g7jda",
+              "name": "sec5",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "jSFul",
+                  "name": "s5Title",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "H46gK",
+                      "name": "s5Bar",
+                      "width": 4,
+                      "height": 14,
+                      "fill": "#1890FF",
+                      "cornerRadius": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "9PC9b",
+                      "name": "s5T",
+                      "fill": "#333333",
+                      "content": "买家留言",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "qTRP7",
+                  "name": "msg1",
+                  "fill": "#666666",
+                  "content": "-",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "line",
+              "id": "uRQhk",
+              "name": "div5",
+              "fill": "#E8E8E8",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "cJZnU",
+              "name": "sec6",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "spguF",
+                  "name": "s6Title",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "YSL2D",
+                      "name": "s6Bar",
+                      "width": 4,
+                      "height": 14,
+                      "fill": "#1890FF",
+                      "cornerRadius": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "nDKXz",
+                      "name": "s6T",
+                      "fill": "#333333",
+                      "content": "订单备注",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "7jiQY",
+                  "name": "msg2",
+                  "fill": "#666666",
+                  "content": "-",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "XuXdH",
+      "x": 724,
+      "y": -50,
+      "name": "我的分红",
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F7FA",
+      "layout": "vertical",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "a0gWf",
+          "name": "hTop",
+          "width": "fill_container",
+          "height": 44,
+          "fill": "#FFFFFF",
+          "padding": [
+            0,
+            16
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "NSveP",
+              "name": "hBack",
+              "width": 24,
+              "height": 24,
+              "iconFontName": "arrow_back_ios",
+              "iconFontFamily": "Material Symbols Outlined",
+              "fill": "#333333"
+            },
+            {
+              "type": "text",
+              "id": "Hdjek",
+              "name": "hTitle",
+              "fill": "#333333",
+              "content": "我的分红",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "cipQL",
+              "name": "hRight",
+              "width": 24,
+              "height": 24
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "4oFgG",
+          "name": "scrollArea",
+          "clip": true,
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 16,
+          "children": [
+            {
+              "type": "frame",
+              "id": "IJIl1",
+              "name": "hero",
+              "width": "fill_container",
+              "fill": "#2B2E3D",
+              "cornerRadius": 12,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#0000001A",
+                "offset": {
+                  "x": 0,
+                  "y": 4
+                },
+                "blur": 12
+              },
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "TF8Hu",
+                  "name": "levelRow",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "9ArRh",
+                      "name": "levelBadge",
+                      "fill": "#E5C185",
+                      "cornerRadius": 12,
+                      "gap": 4,
+                      "padding": [
+                        4,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "OHfKr",
+                          "name": "levelIcon",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "star",
+                          "iconFontFamily": "Material Symbols Outlined",
+                          "fill": "#2B2E3D"
+                        },
+                        {
+                          "type": "text",
+                          "id": "wHTsr",
+                          "name": "levelT",
+                          "fill": "#2B2E3D",
+                          "content": "当前级别: 三星",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "poYVY",
+                      "name": "natPerf",
+                      "fill": "#A8B0C8",
+                      "content": "全国总业绩: ¥50,000,000",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "l7nnd",
+                  "name": "progCol",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "x2E74",
+                      "name": "progT",
+                      "fill": "#E5C185",
+                      "content": "提示：距离四星还差300万业绩",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "synTd",
+                      "name": "progBarBg",
+                      "width": "fill_container",
+                      "height": 6,
+                      "fill": "#4A4E68",
+                      "cornerRadius": 3,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "1gTn2",
+                          "layoutPosition": "absolute",
+                          "x": 0,
+                          "y": 0,
+                          "name": "progBarFg",
+                          "width": 200,
+                          "height": 6,
+                          "fill": "#E5C185",
+                          "cornerRadius": 3
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "71GKj",
+                  "name": "divCol",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    8,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kgzDi",
+                      "name": "divL",
+                      "fill": "#A8B0C8",
+                      "content": "预计可得分红 (元)",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mzdsu",
+                      "name": "divV",
+                      "fill": "#E5C185",
+                      "content": "¥ 12,500.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Wkmrt",
+              "name": "sumCard",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "JQQu0",
+                  "name": "sRow1",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "EuwVv",
+                      "name": "s1L",
+                      "fill": "#666666",
+                      "content": "下级团队总数",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Qyr3S",
+                      "name": "s1V",
+                      "fill": "#333333",
+                      "content": "5 个",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ukphH",
+                  "name": "sRow2",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ucIfu",
+                      "name": "s2Col",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "tFQ4g",
+                          "name": "s2L",
+                          "fill": "#666666",
+                          "content": "有效总业绩",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "2Ynrb",
+                          "name": "s2Sub",
+                          "fill": "#999999",
+                          "content": "(已扣除最高团队业绩)",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Jn6zE",
+                      "name": "s2V",
+                      "fill": "#E53935",
+                      "content": "¥ 8,000,000.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "9t5eA",
+              "name": "listCard",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Za4li",
+                  "name": "listTitle",
+                  "fill": "#333333",
+                  "content": "团队业绩排名",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "frame",
+                  "id": "HZmRy",
+                  "name": "i1",
+                  "width": "fill_container",
+                  "padding": [
+                    8,
+                    0
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jtdWt",
+                      "name": "i1L",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "G5HH4",
+                          "name": "i1Rank",
+                          "width": 24,
+                          "height": 24,
+                          "fill": "#FFD700",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "2XJER",
+                              "name": "i1Rk",
+                              "fill": "#FFFFFF",
+                              "content": "1",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "bold"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "XOLVU",
+                          "name": "i1Name",
+                          "fill": "#333333",
+                          "content": "张三的团队",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "6vLuF",
+                      "name": "i1R",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "QlR45",
+                          "name": "i1V",
+                          "fill": "#999999",
+                          "content": "¥ 5,000,000.00",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "r28ut",
+                          "name": "i1Tag",
+                          "fill": "#F5F5F5",
+                          "cornerRadius": 4,
+                          "padding": [
+                            2,
+                            6
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wgZn2",
+                              "name": "i1TagT",
+                              "fill": "#999999",
+                              "content": "最高(已剔除)",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "z5DQm",
+                  "name": "i2",
+                  "width": "fill_container",
+                  "padding": [
+                    8,
+                    0
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "RMRKb",
+                      "name": "i2L",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "HATi8",
+                          "name": "i2Rank",
+                          "width": 24,
+                          "height": 24,
+                          "fill": "#C0C0C0",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "HAMl5",
+                              "name": "i2Rk",
+                              "fill": "#FFFFFF",
+                              "content": "2",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "bold"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "pxklN",
+                          "name": "i2Name",
+                          "fill": "#333333",
+                          "content": "李四的团队",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "LZCIF",
+                      "name": "i2V",
+                      "fill": "#333333",
+                      "content": "¥ 3,000,000.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "5G0op",
+                  "name": "i3",
+                  "width": "fill_container",
+                  "padding": [
+                    8,
+                    0
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "doLuf",
+                      "name": "i3L",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jpn4A",
+                          "name": "i3Rank",
+                          "width": 24,
+                          "height": 24,
+                          "fill": "#CD7F32",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "yTHi7",
+                              "name": "i3Rk",
+                              "fill": "#FFFFFF",
+                              "content": "3",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "bold"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "QWgia",
+                          "name": "i3Name",
+                          "fill": "#333333",
+                          "content": "王五的团队",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "0iote",
+                      "name": "i3V",
+                      "fill": "#333333",
+                      "content": "¥ 2,500,000.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "5N1OR",
+                  "name": "i4",
+                  "width": "fill_container",
+                  "padding": [
+                    8,
+                    0
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Kd8b4",
+                      "name": "i4L",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "lVp1J",
+                          "name": "i4Rank",
+                          "width": 24,
+                          "height": 24,
+                          "fill": "#E0E0E0",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "PhjAr",
+                              "name": "i4Rk",
+                              "fill": "#666666",
+                              "content": "4",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "bold"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "YRq3h",
+                          "name": "i4Name",
+                          "fill": "#333333",
+                          "content": "赵六的团队",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "26XK3",
+                      "name": "i4V",
+                      "fill": "#333333",
+                      "content": "¥ 1,500,000.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ORoq7",
+                  "name": "i5",
+                  "width": "fill_container",
+                  "padding": [
+                    8,
+                    0
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "q4mZX",
+                      "name": "i5L",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "zmyTa",
+                          "name": "i5Rank",
+                          "width": 24,
+                          "height": 24,
+                          "fill": "#E0E0E0",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "5D0L5",
+                              "name": "i5Rk",
+                              "fill": "#666666",
+                              "content": "5",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "bold"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "fXRQL",
+                          "name": "i5Name",
+                          "fill": "#333333",
+                          "content": "周七的团队",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "JXMaG",
+                      "name": "i5V",
+                      "fill": "#333333",
+                      "content": "¥ 1,000,000.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "tBdCM",
+          "name": "bottomArea",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#0000000D",
+            "offset": {
+              "x": 0,
+              "y": -2
+            },
+            "blur": 8
+          },
+          "layout": "vertical",
+          "padding": [
+            12,
+            16,
+            24,
+            16
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "3cJHj",
+              "name": "btnDetail",
+              "width": "fill_container",
+              "height": 48,
+              "fill": "#2B2E3D",
+              "cornerRadius": 24,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "oiiYr",
+                  "name": "btnT",
+                  "fill": "#E5C185",
+                  "content": "查看分红明细",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "bold"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "fVBvz",
+      "x": 1150,
+      "y": -50,
+      "name": "分红记录",
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F5F5",
+      "layout": "vertical",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "ACrHu",
+          "name": "hTop",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFFFFF",
+          "padding": [
+            0,
+            16
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "uIqL2",
+              "name": "hBack",
+              "width": 24,
+              "height": 24,
+              "iconFontName": "close",
+              "iconFontFamily": "Material Symbols Outlined",
+              "fill": "#333333"
+            },
+            {
+              "type": "frame",
+              "id": "5gj4N",
+              "name": "hTitleCol",
+              "layout": "vertical",
+              "gap": 2,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Grxe6",
+                  "name": "hTitle",
+                  "fill": "#333333",
+                  "content": "分红记录",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "100gr",
+                  "name": "hSub",
+                  "fill": "#999999",
+                  "content": "shanchuan.singbada.com",
+                  "fontFamily": "Inter",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "icon_font",
+              "id": "AyLoK",
+              "name": "hRight",
+              "width": 24,
+              "height": 24,
+              "iconFontName": "more_horiz",
+              "iconFontFamily": "Material Symbols Outlined",
+              "fill": "#333333"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "AgzDN",
+          "name": "scrollArea",
+          "clip": true,
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "DY1kZ",
+              "name": "heroCard",
+              "width": "fill_container",
+              "fill": "#E5C185",
+              "padding": 24,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "n43rx",
+                  "name": "heroLeft",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pUZjr",
+                      "name": "heroL",
+                      "opacity": 0.8,
+                      "fill": "#FFFFFF",
+                      "content": "累计分红",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pXLyy",
+                      "name": "heroV",
+                      "fill": "#FFFFFF",
+                      "content": "¥ 37500.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 32,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon_font",
+                  "id": "xxEB6",
+                  "name": "heroIcon",
+                  "opacity": 0.3,
+                  "width": 48,
+                  "height": 48,
+                  "iconFontName": "payments",
+                  "iconFontFamily": "Material Symbols Outlined",
+                  "fill": "#FFFFFF"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BD1BD",
+              "name": "monthBar",
+              "width": "fill_container",
+              "fill": "#F5F5F5",
+              "padding": [
+                16,
+                16,
+                8,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "w335G",
+                  "name": "monthT",
+                  "fill": "#666666",
+                  "content": "2026-03",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "bold"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "CNbBT",
+              "name": "listArea",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Z6Yab",
+                  "name": "item1",
+                  "width": "fill_container",
+                  "stroke": {
+                    "thickness": {
+                      "bottom": 1
+                    },
+                    "fill": "#F0F0F0"
+                  },
+                  "padding": 16,
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "L8ah2",
+                      "name": "i1L",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Wp4R6",
+                          "name": "i1T",
+                          "fill": "#333333",
+                          "content": "获得3月一星分红",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "WVLVu",
+                          "name": "i1D",
+                          "fill": "#999999",
+                          "content": "2026-03-26 21:13:56",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "zCqg0",
+                      "name": "i1V",
+                      "fill": "#999999",
+                      "content": "+12500.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "mYIXX",
+              "name": "listArea",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "zjlau",
+                  "name": "item1",
+                  "width": "fill_container",
+                  "stroke": {
+                    "thickness": {
+                      "bottom": 1
+                    },
+                    "fill": "#F0F0F0"
+                  },
+                  "padding": 16,
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "8mSYY",
+                      "name": "i1L",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "6JcNc",
+                          "name": "i1T",
+                          "fill": "#333333",
+                          "content": "获得3月二星分红",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "mHS9B",
+                          "name": "i1D",
+                          "fill": "#999999",
+                          "content": "2026-03-26 21:13:56",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Vzmoe",
+                      "name": "i1V",
+                      "fill": "#999999",
+                      "content": "+12500.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "0lReM",
+              "name": "listArea",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "C7Uyv",
+                  "name": "item1",
+                  "width": "fill_container",
+                  "stroke": {
+                    "thickness": {
+                      "bottom": 1
+                    },
+                    "fill": "#F0F0F0"
+                  },
+                  "padding": 16,
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pedQQ",
+                      "name": "i1L",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qrwZX",
+                          "name": "i1T",
+                          "fill": "#333333",
+                          "content": "获得3月三星分红",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "oIBhx",
+                          "name": "i1D",
+                          "fill": "#999999",
+                          "content": "2026-03-26 21:13:56",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "C7JI0",
+                      "name": "i1V",
+                      "fill": "#999999",
+                      "content": "+12500.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "SayV3",
+              "name": "endMark",
+              "width": "fill_container",
+              "padding": 24,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "j1CYN",
+                  "name": "endT",
+                  "fill": "#999999",
+                  "content": "我也是有底线的",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "svGLO",
+      "x": 1285,
+      "y": 1103,
+      "name": "提现设置",
+      "width": 800,
+      "fill": "#F0F2F5",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "m11Si",
+          "name": "hTop",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "#E8E8E8"
+          },
+          "padding": [
+            0,
+            24
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "oL7gN",
+              "name": "hTitle",
+              "fill": "#333333",
+              "content": "分销配置",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "bold"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FzUgE",
+          "name": "tabs",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "stroke": {
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "#E8E8E8"
+          },
+          "padding": [
+            0,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "QMcf9",
+              "name": "tab1",
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "u4Xo2",
+                  "name": "t1T",
+                  "fill": "#333333",
+                  "content": "分销模式",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "EmGqI",
+              "name": "tab2",
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "0Qfzz",
+                  "name": "t2T",
+                  "fill": "#333333",
+                  "content": "返佣设置",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "1Fn2s",
+              "name": "tab3",
+              "stroke": {
+                "thickness": {
+                  "bottom": 2
+                },
+                "fill": "#1890FF"
+              },
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Tztma",
+                  "name": "t3T",
+                  "fill": "#1890FF",
+                  "content": "提现设置",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "4tnH3",
+          "name": "cWrapper",
+          "width": "fill_container",
+          "layout": "vertical",
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "WwWl9",
+              "name": "fArea",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 4,
+              "layout": "vertical",
+              "gap": 32,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "VoTNT",
+                  "name": "row1",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "s1K7b",
+                      "name": "l1",
+                      "fill": "#666666",
+                      "textGrowth": "fixed-width",
+                      "width": 120,
+                      "content": "提现最低金额:",
+                      "textAlign": "right",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NF3Vc",
+                      "name": "v1Col",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "AHsP9",
+                          "name": "inp1",
+                          "width": 300,
+                          "height": 32,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 2,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#D9D9D9"
+                          },
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "XJHrH",
+                              "name": "t1",
+                              "fill": "#333333",
+                              "content": "100",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "6Ml2V",
+                          "name": "s1",
+                          "fill": "#999999",
+                          "content": "用户提现最低金额限制",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FqBWQ",
+                  "name": "rowMax",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "F7qsY",
+                      "name": "lMax",
+                      "fill": "#666666",
+                      "textGrowth": "fixed-width",
+                      "width": 120,
+                      "content": "提现最高金额:",
+                      "textAlign": "right",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "5nDrx",
+                      "name": "vMaxCol",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "XS7do",
+                          "name": "inpMax",
+                          "width": 300,
+                          "height": 32,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 2,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#D9D9D9"
+                          },
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MSHJS",
+                              "name": "tMax",
+                              "fill": "#333333",
+                              "content": "10000",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "9QZGk",
+                          "name": "sMax",
+                          "fill": "#999999",
+                          "content": "用户单次提现最高金额限制",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jkwgl",
+                  "name": "row2",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vaFB2",
+                      "name": "l2",
+                      "fill": "#666666",
+                      "textGrowth": "fixed-width",
+                      "width": 120,
+                      "content": "提现银行卡:",
+                      "textAlign": "right",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nYxlQ",
+                      "name": "v2Col",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "xnDZa",
+                          "name": "inp2",
+                          "width": 400,
+                          "height": 100,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 2,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#D9D9D9"
+                          },
+                          "layout": "vertical",
+                          "padding": 12,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gNjuI",
+                              "name": "t2",
+                              "fill": "#333333",
+                              "content": "中国银行",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "WthD5",
+                          "name": "s2",
+                          "fill": "#999999",
+                          "content": "配置提现银行卡类型，每个银行换行",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mXjpM",
+                  "name": "row3",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "u7UXx",
+                      "name": "l3",
+                      "fill": "#666666",
+                      "textGrowth": "fixed-width",
+                      "width": 120,
+                      "content": "提现方式:",
+                      "textAlign": "right",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "5kjok",
+                      "name": "v3Col",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "zNmtb",
+                          "name": "cbOpts",
+                          "gap": 24,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "XUXm0",
+                              "name": "cbo1",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "N2QYh",
+                                  "name": "cb1i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "fill": "#1890FF",
+                                  "cornerRadius": 2,
+                                  "layout": "vertical",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon_font",
+                                      "id": "wJesI",
+                                      "name": "cb1icon",
+                                      "width": 12,
+                                      "height": 12,
+                                      "iconFontName": "check",
+                                      "iconFontFamily": "Material Symbols Outlined",
+                                      "fill": "#FFFFFF"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "WDhUJ",
+                                  "name": "cb1t",
+                                  "fill": "#333333",
+                                  "content": "银行卡",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "tKsLL",
+                              "name": "cbo2",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "OEYOQ",
+                                  "name": "cb2i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "cornerRadius": 2,
+                                  "stroke": {
+                                    "thickness": 1,
+                                    "fill": "#D9D9D9"
+                                  }
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "cay1B",
+                                  "name": "cb2t",
+                                  "fill": "#333333",
+                                  "content": "微信",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "ftT5p",
+                          "name": "s3",
+                          "fill": "#999999",
+                          "content": "开启后用户才可以选择该提现方式",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "jdDET",
+      "x": 2195,
+      "y": 1103,
+      "name": "分销设置",
+      "width": 800,
+      "fill": "#F0F2F5",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "wVsxw",
+          "name": "hTop",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "#E8E8E8"
+          },
+          "padding": [
+            0,
+            24
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "tfsA8",
+              "name": "hTitle",
+              "fill": "#333333",
+              "content": "分销配置",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "bold"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "uHULe",
+          "name": "tabs",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "stroke": {
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "#E8E8E8"
+          },
+          "padding": [
+            0,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "gvSBS",
+              "name": "tab1",
+              "stroke": {
+                "thickness": {
+                  "bottom": 2
+                },
+                "fill": "#1890FF"
+              },
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "pGu1F",
+                  "name": "t1T",
+                  "fill": "#1890FF",
+                  "content": "分销模式",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ohdIh",
+              "name": "tab2",
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Y3QS4",
+                  "name": "t2T",
+                  "fill": "#333333",
+                  "content": "返佣设置",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "pZK5R",
+              "name": "tab3",
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "y20aU",
+                  "name": "t3T",
+                  "fill": "#333333",
+                  "content": "提现设置",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "at3hi",
+          "name": "contentWrapper",
+          "width": "fill_container",
+          "layout": "vertical",
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "fb1on",
+              "name": "formArea",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 4,
+              "layout": "vertical",
+              "gap": 32,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ADvB9",
+                  "name": "row1",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qD1TS",
+                      "name": "l1",
+                      "fill": "#666666",
+                      "textGrowth": "fixed-width",
+                      "width": 120,
+                      "content": "分销启用:",
+                      "textAlign": "right",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bgoRg",
+                      "name": "v1Col",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "EPyrq",
+                          "name": "r1opts",
+                          "gap": 24,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "qFDUo",
+                              "name": "r1o1",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "7TgG0",
+                                  "name": "r1o1i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "fill": "#1890FF",
+                                  "cornerRadius": 8,
+                                  "layout": "vertical",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "B2Aqn",
+                                      "name": "r1o1ic",
+                                      "width": 6,
+                                      "height": 6,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 3
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "rENTW",
+                                  "name": "r1o1t",
+                                  "fill": "#333333",
+                                  "content": "开启",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "a7OUY",
+                              "name": "r1o2",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "b5kCp",
+                                  "name": "r1o2i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "cornerRadius": 8,
+                                  "stroke": {
+                                    "thickness": 1,
+                                    "fill": "#D9D9D9"
+                                  }
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "juKw4",
+                                  "name": "r1o2t",
+                                  "fill": "#333333",
+                                  "content": "关闭",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "BY8Tp",
+                          "name": "r1sub",
+                          "fill": "#999999",
+                          "content": "商城分销功能开启关闭",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "d5bbr",
+                  "name": "row2",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KAJ53",
+                      "name": "l2",
+                      "fill": "#666666",
+                      "textGrowth": "fixed-width",
+                      "width": 120,
+                      "content": "分销模式:",
+                      "textAlign": "right",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rg9ZT",
+                      "name": "v2Col",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "amup5",
+                          "name": "r2opts",
+                          "gap": 24,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "2b5TV",
+                              "name": "r2o1",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "JWmt9",
+                                  "name": "r2o1i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "cornerRadius": 8,
+                                  "stroke": {
+                                    "thickness": 1,
+                                    "fill": "#D9D9D9"
+                                  }
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "X7tPP",
+                                  "name": "r2o1t",
+                                  "fill": "#333333",
+                                  "content": "指定分销",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "C8DF8",
+                              "name": "r2o2",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "3vIDd",
+                                  "name": "r2o2i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "fill": "#1890FF",
+                                  "cornerRadius": 8,
+                                  "layout": "vertical",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "IH34A",
+                                      "name": "r2o2ic",
+                                      "width": 6,
+                                      "height": 6,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 3
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Z1EzT",
+                                  "name": "r2o2t",
+                                  "fill": "#333333",
+                                  "content": "人人分销",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "zgO1N",
+                          "name": "r2sub",
+                          "fill": "#999999",
+                          "content": "人人分销默认每个人都可以分销，指定分销仅可后台手动设置推广员，满额分销指用户购买商品满足消费金额后自动开启分销",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JkFTA",
+                  "name": "row3",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KBlXd",
+                      "name": "l3",
+                      "fill": "#666666",
+                      "textGrowth": "fixed-width",
+                      "width": 120,
+                      "content": "分销关系绑定:",
+                      "textAlign": "right",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MA0Ic",
+                      "name": "v3Col",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vx0Y2",
+                          "name": "r3opts",
+                          "gap": 24,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "J2CVS",
+                              "name": "r3o1",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "AdC5Y",
+                                  "name": "r3o1i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "fill": "#1890FF",
+                                  "cornerRadius": 8,
+                                  "layout": "vertical",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "QrcmT",
+                                      "name": "r3o1ic",
+                                      "width": 6,
+                                      "height": 6,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 3
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "T0RqD",
+                                  "name": "r3o1t",
+                                  "fill": "#333333",
+                                  "content": "所有用户",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "s1fW4",
+                              "name": "r3o2",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "maYPh",
+                                  "name": "r3o2i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "cornerRadius": 8,
+                                  "stroke": {
+                                    "thickness": 1,
+                                    "fill": "#D9D9D9"
+                                  }
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "PYscK",
+                                  "name": "r3o2t",
+                                  "fill": "#333333",
+                                  "content": "新用户",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "VK2Kb",
+                          "name": "r3sub",
+                          "fill": "#999999",
+                          "content": "所有用户指所有没有上级推广人的用户...",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZA8oW",
+                  "name": "row4",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DnGmg",
+                      "name": "l4",
+                      "fill": "#666666",
+                      "textGrowth": "fixed-width",
+                      "width": 120,
+                      "content": "分销层级:",
+                      "textAlign": "right",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "8n2EO",
+                      "name": "v4Col",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vVM2D",
+                          "name": "r4opts",
+                          "gap": 24,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "aBSFN",
+                              "name": "r4o1",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "IH1wW",
+                                  "name": "r4o1i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "cornerRadius": 8,
+                                  "stroke": {
+                                    "thickness": 1,
+                                    "fill": "#D9D9D9"
+                                  }
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "c7XKM",
+                                  "name": "r4o1t",
+                                  "fill": "#333333",
+                                  "content": "一级分销",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "hAV7v",
+                              "name": "r4o2",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "yuSzu",
+                                  "name": "r4o2i",
+                                  "width": 16,
+                                  "height": 16,
+                                  "fill": "#1890FF",
+                                  "cornerRadius": 8,
+                                  "layout": "vertical",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "KGVSj",
+                                      "name": "r4o2ic",
+                                      "width": 6,
+                                      "height": 6,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 3
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "knyqN",
+                                  "name": "r4o2t",
+                                  "fill": "#333333",
+                                  "content": "二级分销",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "4U8Cg",
+                              "name": "r4hint",
+                              "fill": "#FAAD14",
+                              "content": "（二级佣金为一二级分销商级别差的提成）",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "QJnhR",
+                          "name": "r4sub",
+                          "fill": "#999999",
+                          "content": "分销层级，一级是只返上级一层的佣金，二级是返上级和上上级的佣金",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "6BO5x",
+                  "name": "btnRow",
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    136
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xxiLe",
+                      "name": "btnSub",
+                      "width": 80,
+                      "height": 32,
+                      "fill": "#1890FF",
+                      "cornerRadius": 4,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "XAZmG",
+                          "name": "btnSubT",
+                          "fill": "#FFFFFF",
+                          "content": "提交",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "M6j6R",
+      "x": 3130,
+      "y": 1103,
+      "name": "分红设置",
+      "width": 800,
+      "fill": "#F0F2F5",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "NFfDc",
+          "name": "hTop",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "#E8E8E8"
+          },
+          "padding": [
+            0,
+            24
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "PIrRl",
+              "name": "hTitle",
+              "fill": "#333333",
+              "content": "分销配置",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "bold"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Rv2Cs",
+          "name": "tabs",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "stroke": {
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "#E8E8E8"
+          },
+          "padding": [
+            0,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "xWU20",
+              "name": "tab1",
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "H6Ilo",
+                  "name": "t1T",
+                  "fill": "#333333",
+                  "content": "分销模式",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "bb2HT",
+              "name": "tab2",
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "gGJCv",
+                  "name": "t2T",
+                  "fill": "#333333",
+                  "content": "返佣设置",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "lyBMf",
+              "name": "tab3",
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "NsfD6",
+                  "name": "t3T",
+                  "fill": "#333333",
+                  "content": "提现设置",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "UNzlL",
+              "name": "tab4",
+              "stroke": {
+                "thickness": {
+                  "bottom": 2
+                },
+                "fill": "#1890FF"
+              },
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "6HJhd",
+                  "name": "t4T",
+                  "fill": "#1890FF",
+                  "content": "分红设置",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "vkeCx",
+          "name": "cWrapper",
+          "width": "fill_container",
+          "layout": "vertical",
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "OSs7n",
+              "name": "fArea",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 4,
+              "layout": "vertical",
+              "gap": 24,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "byvaK",
+                  "name": "toolbar",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FmbJz",
+                      "name": "addBtn",
+                      "fill": "#1890FF",
+                      "cornerRadius": 4,
+                      "layout": "vertical",
+                      "padding": [
+                        6,
+                        16
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "W0N3F",
+                          "name": "addBtnT",
+                          "fill": "#FFFFFF",
+                          "content": "+ 新增",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hG1xy",
+                  "name": "table",
+                  "width": "fill_container",
+                  "cornerRadius": 4,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#E8E8E8"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XtxNX",
+                      "name": "th",
+                      "width": "fill_container",
+                      "fill": "#FAFAFA",
+                      "stroke": {
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "#E8E8E8"
+                      },
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RIJo7",
+                          "name": "th1",
+                          "fill": "#333333",
+                          "textGrowth": "fixed-width",
+                          "width": 200,
+                          "content": "分销商级别",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DK6ZS",
+                          "name": "th2",
+                          "fill": "#333333",
+                          "textGrowth": "fixed-width",
+                          "width": 200,
+                          "content": "分红比例(%)",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "4Jwp5",
+                          "name": "th3",
+                          "fill": "#333333",
+                          "textGrowth": "fixed-width",
+                          "width": 100,
+                          "content": "操作",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "S0D7V",
+                      "name": "tr1",
+                      "width": "fill_container",
+                      "stroke": {
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "#E8E8E8"
+                      },
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "EcVvG",
+                          "name": "td1_1",
+                          "fill": "#666666",
+                          "textGrowth": "fixed-width",
+                          "width": 200,
+                          "content": "一星",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fi39K",
+                          "name": "td1_2",
+                          "fill": "#666666",
+                          "textGrowth": "fixed-width",
+                          "width": 200,
+                          "content": "1.00",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Exhuk",
+                          "name": "td1_op",
+                          "width": 100,
+                          "gap": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lPghB",
+                              "name": "op1_edit",
+                              "fill": "#1890FF",
+                              "content": "编辑",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "aeVeo",
+                              "name": "op1_del",
+                              "fill": "#FF4D4F",
+                              "content": "删除",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WGlLl",
+                      "name": "tr2",
+                      "width": "fill_container",
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DdXgr",
+                          "name": "td2_1",
+                          "fill": "#666666",
+                          "textGrowth": "fixed-width",
+                          "width": 200,
+                          "content": "二星",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gjrhr",
+                          "name": "td2_2",
+                          "fill": "#666666",
+                          "textGrowth": "fixed-width",
+                          "width": 200,
+                          "content": "2.00",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "TLNRD",
+                          "name": "td2_op",
+                          "width": 100,
+                          "gap": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "NAu16",
+                              "name": "op2_edit",
+                              "fill": "#1890FF",
+                              "content": "编辑",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "YerGK",
+                              "name": "op2_del",
+                              "fill": "#FF4D4F",
+                              "content": "删除",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "f1Z5B",
+      "x": 3972,
+      "y": 1103,
+      "name": "新增分红设置弹窗",
+      "width": 480,
+      "fill": "#FFFFFF",
+      "cornerRadius": 4,
+      "effect": {
+        "type": "shadow",
+        "shadowType": "outer",
+        "color": "#00000033",
+        "offset": {
+          "x": 0,
+          "y": 4
+        },
+        "blur": 12
+      },
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "izpbi",
+          "name": "mHeader",
+          "width": "fill_container",
+          "stroke": {
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "#F0F0F0"
+          },
+          "padding": [
+            16,
+            24
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "IDMX6",
+              "name": "mTitle",
+              "fill": "#333333",
+              "content": "新增分红设置",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "icon_font",
+              "id": "23idD",
+              "name": "mClose",
+              "width": 20,
+              "height": 20,
+              "iconFontName": "close",
+              "iconFontFamily": "Material Symbols Outlined",
+              "fill": "#999999"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cbdaB",
+          "name": "mBody",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "qJkQG",
+              "name": "rowLevel",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xMSFr",
+                  "name": "req1",
+                  "fill": "#FF4D4F",
+                  "content": "*",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "UJq4z",
+                  "name": "lbl1",
+                  "fill": "#666666",
+                  "textGrowth": "fixed-width",
+                  "width": 80,
+                  "content": "分销商级别:",
+                  "textAlign": "right",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "sDIWS",
+                  "name": "sel1",
+                  "width": 280,
+                  "height": 32,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 2,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#D9D9D9"
+                  },
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "7RUnQ",
+                      "name": "sel1T",
+                      "fill": "#BFBFBF",
+                      "content": "请选择分销商级别",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "pShy4",
+                      "name": "sel1I",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "keyboard_arrow_down",
+                      "iconFontFamily": "Material Symbols Outlined",
+                      "fill": "#999999"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ORTfN",
+              "name": "rowRatio",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "FH1Ws",
+                  "name": "req2",
+                  "fill": "#FF4D4F",
+                  "content": "*",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "OBJmJ",
+                  "name": "lbl2",
+                  "fill": "#666666",
+                  "textGrowth": "fixed-width",
+                  "width": 80,
+                  "content": "分红比例:",
+                  "textAlign": "right",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "9EOI8",
+                  "name": "inp2",
+                  "width": 280,
+                  "height": 32,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 2,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#D9D9D9"
+                  },
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Nb6lx",
+                      "name": "inp2T",
+                      "fill": "#BFBFBF",
+                      "content": "请输入分红比例",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "GlxYn",
+                  "name": "unit2",
+                  "fill": "#333333",
+                  "content": "%",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "iSzgB",
+          "name": "mFooter",
+          "width": "fill_container",
+          "stroke": {
+            "thickness": {
+              "top": 1
+            },
+            "fill": "#F0F0F0"
+          },
+          "gap": 12,
+          "padding": [
+            12,
+            24,
+            16,
+            24
+          ],
+          "justifyContent": "end",
+          "children": [
+            {
+              "type": "frame",
+              "id": "xqnot",
+              "name": "btnCancel",
+              "fill": "#FFFFFF",
+              "cornerRadius": 2,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#D9D9D9"
+              },
+              "layout": "vertical",
+              "padding": [
+                6,
+                16
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "bix0j",
+                  "name": "btnCancelT",
+                  "fill": "#333333",
+                  "content": "取消",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "v50JZ",
+              "name": "btnOk",
+              "fill": "#1890FF",
+              "cornerRadius": 2,
+              "layout": "vertical",
+              "padding": [
+                6,
+                16
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "fcK1x",
+                  "name": "btnOkT",
+                  "fill": "#FFFFFF",
+                  "content": "确定",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

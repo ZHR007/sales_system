@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "nodes": {
+    "document": {
+      "id": "document",
+      "type": "document",
+      "children": []
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": [
+    {
+      "name": "pencil",
+      "command": [
+        "python",
+        "D:\\Trae\\sales_system\\.trae\\pencil_mcp_proxy.py"
+      ]
+    }
+  ]
+}
